@@ -1,49 +1,44 @@
 # Customer Purchase Prediction
 
-Predict customer purchase amounts and purchase likelihood using regression models.
+A machine learning project that analyzes customer data to predict purchasing behavior and estimate purchase amounts.
 
-## Objective
+## Objectives
+- Explore customer purchasing patterns.
+- Prepare and preprocess customer data.
+- Apply regression and classification techniques where appropriate.
+- Evaluate model performance.
+- Understand factors influencing customer purchases.
 
-Describe the real-world question this project addresses and what a successful outcome would mean.
+## Technologies Used
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
 
-## Dataset
+## Project Structure
+- `customer_purchase_prediction.ipynb` – Data analysis and model implementation.
 
-- **Source:** Add the original dataset link.
-- **Rows and columns:** Record after inspection.
-- **Target variable:** Identify if this is a supervised learning task.
-- **License / usage:** Confirm that the dataset may be used and redistributed as intended.
+## How to Run
 
-Do not commit restricted, private, or unnecessarily large datasets. If the dataset cannot be redistributed, provide download instructions and keep the data out of Git.
-
-## Methods
-
-Describe the data preparation, exploratory analysis, model(s), and evaluation approach used.
-
-## Results
-
-Add actual metrics, plots, and observations after running the analysis. Do not add placeholder or invented scores.
-
-## Key findings
-
-Summarise what the results mean, including important limitations.
-
-## Run locally
-
-From the repository root:
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
 jupyter notebook
 ```
 
-Open the notebook in this folder and run it from top to bottom.
-
-## Project contents
-
-- `*.ipynb` — analysis and model implementation
-- `dataset/` — dataset files only when redistribution is permitted
-- `outputs/` — generated charts and result artefacts
+Open the notebook and run the cells.
 
 ## Author
 
-Tanish Ghormare · [GitHub](https://github.com/tanishghormare18)
+**Tanish Ghormare**
+
+[GitHub](https://github.com/tanishghormare18) · [LinkedIn](https://www.linkedin.com/in/tanish-ghormare/)
